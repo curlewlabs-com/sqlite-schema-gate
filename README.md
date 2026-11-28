@@ -65,11 +65,12 @@ quiet on the ones that do not.
 
 ## How to use it
 
-The package is `@curlewlabs-com/sqlite-schema-gate`. It is not on the npm
-registry: install it from the GitHub release tarball, with an exact pin:
+Install `@curlewlabs-com/sqlite-schema-gate` from its GitHub release tarball.
+Copy the exact Bun command from the
+[latest release notes](https://github.com/curlewlabs-com/sqlite-schema-gate/releases/latest).
 
 ```sh
-bun add https://github.com/curlewlabs-com/sqlite-schema-gate/releases/download/v0.2.1/curlewlabs-com-sqlite-schema-gate-0.2.1.tgz
+bun add 'https://github.com/curlewlabs-com/sqlite-schema-gate/releases/download/<tag>/curlewlabs-com-sqlite-schema-gate-<version>.tgz'
 ```
 
 The package ships TypeScript sources; Vitest, Wrangler and Bun compile them.
